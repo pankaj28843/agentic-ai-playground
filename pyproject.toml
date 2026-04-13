@@ -32,7 +32,7 @@ test = [
 lint = [
     "ruff>=0.14.11",
     "pre-commit>=4.5.0",
-    "bandit[toml]>=1.8.3",
+    "bandit[toml]>=1.9.4",
 ]
 
 [tool.pytest.ini_options]
